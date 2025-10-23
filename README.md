@@ -1,1 +1,1 @@
-#How to navigate github
+This is an auxillary repo for the org
